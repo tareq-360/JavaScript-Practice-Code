@@ -1,0 +1,13 @@
+
+h1{
+    text-align: center;
+}
+.para-style{
+    background: rgba(255, 68, 0, 0.288);
+    border: 2px solid red;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+}
